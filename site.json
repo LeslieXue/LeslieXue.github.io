@@ -1,0 +1,51 @@
+{
+  "profile": {
+    "first_name": "Jiaxiang",
+    "preferred_name": "Leslie",
+    "last_name": "Xue",
+    "degree": "Master of Biostatistics",
+    "university": "Duke University",
+    "email": "leslie.xue@duke.edu",
+    "linkedin": "https://www.linkedin.com/in/leslie-xue-80a1623b4/",
+    "location": "Durham, NC",
+    "photo_caption": "By the lake, Chicago · 2026"
+  },
+  "about": [
+    "I am a master’s student in Biostatistics at Duke University, interested in **machine learning, language models, and AI for healthcare**.",
+    "My research interests center on **reliable and interpretable machine learning**: understanding how models learn, which information they rely on, and how their behavior changes across settings. I am especially interested in language models and learning from health data.",
+    "I received my B.S. in Information and Computing Science from Shanghai University in 2026. My background combines mathematics, statistical modeling, and programming, with experience in algorithm development, signal processing, and applied data analysis."
+  ],
+  "news": [
+    {
+      "label": "Currently",
+      "text": "I am looking for research collaborations and summer 2027 internship opportunities in machine learning, data science, and health AI."
+    },
+    {
+      "label": "Fall 2028",
+      "text": "I plan to pursue a PhD beginning in Fall 2028 and welcome conversations with researchers working in related areas."
+    }
+  ],
+  "projects_intro": "Selected work in signal processing and multimodal performance analysis.",
+  "projects": [
+    {
+      "id": "pitch",
+      "year": "2025",
+      "title": "Voice Audio Pitch Recognition Algorithm Optimization",
+      "topic": "Signal processing · Algorithm development",
+      "description": ""
+    },
+    {
+      "id": "freediving",
+      "year": "2026",
+      "title": "Multimodal Freediving Performance Analysis & Optimization",
+      "topic": "Multimodal data · Performance analysis",
+      "description": ""
+    }
+  ],
+  "contact": [
+    "I welcome conversations about research collaborations, summer internships, and shared interests in machine learning and healthcare AI.",
+    "Email is the best way to reach me. You can also connect with me on LinkedIn.",
+    "I am based in Durham, North Carolina, and plan to pursue doctoral study beginning in Fall 2028."
+  ],
+  "cv_description": "Education, research, internships, and selected experience."
+}
