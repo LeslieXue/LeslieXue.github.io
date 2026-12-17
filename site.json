@@ -11,9 +11,9 @@
     "photo_caption": "By the lake, Chicago · 2026"
   },
   "about": [
-    "I am a master’s student in Biostatistics at Duke University, interested in **machine learning, language models, and AI for healthcare**.",
+    "I am a master’s student in Biostatistics at Duke University, supervised by [Matthew Engelhard](https://engelhard-lab.github.io/). I am interested in **machine learning, language models, and AI for healthcare**.",
     "My research interests center on **reliable and interpretable machine learning**: understanding how models learn, which information they rely on, and how their behavior changes across settings. I am especially interested in language models and learning from health data.",
-    "I received my B.S. in Information and Computing Science from Shanghai University in 2026. My background combines mathematics, statistical modeling, and programming, with experience in algorithm development, signal processing, and applied data analysis."
+    "I received my B.S. in Information and Computing Science from Shanghai University in 2026, where I was supervised by [Qiqin Xie](https://math.shu.edu.cn/info/1021/3602.htm). My background combines mathematics, statistical modeling, and programming, with experience in algorithm development, signal processing, and applied data analysis."
   ],
   "news": [
     {

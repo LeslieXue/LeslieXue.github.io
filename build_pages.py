@@ -62,8 +62,19 @@ CV_PAGE = f'''<header class="cv-heading"><div><h1>Curriculum vitae</h1><p>Educat
 <p class="cv-help">If the document does not appear, use the download button above.</p>'''
 
 def rich(text):
-    text = escape(str(text))
-    return re.sub(r'\*\*([^*]+)\*\*', r'<strong>\1</strong>', text)
+    """Render plain text, **bold**, and [label](http(s)://...) safely."""
+    text = str(text)
+    pattern = r'\[([^\]\n]+)\]\((https?://[^\s<>"()]+)\)|\*\*([^*\n]+)\*\*'
+    parts, previous_end = [], 0
+    for match in re.finditer(pattern, text):
+        parts.append(escape(text[previous_end:match.start()]))
+        if match[1] is not None:
+            parts.append('<a href="' + escape(match[2], quote=True) + '" target="_blank" rel="noopener noreferrer">' + escape(match[1]) + '</a>')
+        else:
+            parts.append('<strong>' + escape(match[3]) + '</strong>')
+        previous_end = match.end()
+    parts.append(escape(text[previous_end:]))
+    return ''.join(parts)
 
 def paragraphs(items):
     return ''.join('<p>' + rich(item) + '</p>' for item in items)
@@ -83,7 +94,7 @@ CONTACT = re.sub(r'(<h1 id="contact-title">Contact</h1>).*?(</section>)', lambda
 CV_PAGE = CV_PAGE.replace('Education, research, internships, and selected experience.', escape(SITE['cv_description']))
 CONTENTS = dict(about=ABOUT, projects=PROJECTS, contact=CONTACT, cv=CV_PAGE)
 
-# Profile fields are escaped before substitution. Paragraphs support only **bold**.
+# Profile fields are escaped before substitution. Paragraphs support bold and links.
 full_name = ' '.join([PROFILE['first_name'], PROFILE['last_name']])
 for key in CONTENTS:
     text = CONTENTS[key]
